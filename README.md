@@ -1,27 +1,35 @@
-# sql-query-mastery
-A progressive SQL practice and mini-project repository covering **Level 1 to Level 20+** (on the path to Level 30), moving from foundational queries and relational joins to full schema design and analytical reporting.
+# SQL Practice & Database Projects
 
-## Repository Index (Levels 1–20+)
+A structured collection of SQL queries, relational schemas, and applied database projects covering core querying, data aggregation, conditional logic, subqueries, and end-to-end schema operations.
 
-| Level | Topic | File | Key SQL Concepts |
-| :--- | :--- | :--- | :--- |
-| 01 | Basic Retrieval | `level-01-basic-select.sql` | `SELECT`, column projection, `SELECT *` |
-| 02 | Filtering Numbers | `level-02-where-numbers.sql` | `WHERE`, `=`, `!=`, `<`, `<=`, `>`, `>=`, `BETWEEN`, `NOT BETWEEN`, `LIMIT` |
-| 03 | Filtering Text | `level-03-where-text.sql` | `WHERE`, string literals, `LIKE`, `NOT LIKE`, `%`, `IN` |
-| 04 | Sorting & Limiting | `level-04-sorting-limiting.sql` | `DISTINCT`, `ORDER BY`, `ASC`, `DESC`, `LIMIT`, `OFFSET` |
-| 05 | Set Operations | `level-05-set-operations.sql` | `UNION`, `UNION ALL`, column aliases in set queries |
-| 06 | Inner Joins | `level-06-inner-join.sql` | `INNER JOIN`, foreign/primary key matching, table qualifiers |
-| 07 | Outer Joins | `level-07-outer-joins.sql` | `LEFT JOIN`, `IS NULL` filtering, unmatched row discovery |
-| 08 | Null Handling | `level-08-null-handling.sql` | `IS NULL`, `IS NOT NULL`, `COALESCE` |
-| 09 | Expressions & Aliases | `level-09-expressions-aliases.sql` | Arithmetic expressions (`*`, `+`), `AS` aliases, `WHERE` on calculated values |
-| 10 | Aggregate Functions | `level-10-aggregates.sql` | `COUNT(*)`, `SUM`, `AVG`, `MIN`, `MAX` |
-| 11 | Grouping Data | `level-11-group-by.sql` | `GROUP BY`, per-group aggregations, ordering aggregates |
-| 12 | Filtering Groups | `level-12-having.sql` | `HAVING` vs `WHERE`, post-aggregation filtering |
-| 13 | Conditional Logic | `level-13-case-when.sql` | `CASE WHEN ... THEN ... ELSE ... END`, conditional aggregation |
-| 14 | Subqueries | `level-14-subqueries.sql` | Scalar subqueries, `IN`, `NOT IN`, dynamic filtering |
-| 15 | String & Date Functions | `level-15-string-date-functions.sql` | `UPPER`, `LOWER`, `CONCAT`, `CHAR_LENGTH`, `YEAR`, `MONTH` |
-| 16 | Project: Smart Library & Book Lending System | `level-16-smart-library-project.sql` | `CREATE TABLE`, `FOREIGN KEY`, `INSERT`, `JOIN`, `CASE`, `DATEDIFF`, `UPDATE`, `DELETE` |
-| 17 | Project: Ride-Share & Fare Analytics Database | `level-17-ride-share-analytics-project.sql` | Fare & surge calculations, `LEFT JOIN` with `AND`, `ROUND`, `HAVING`, `UPDATE`, `DELETE` |
-| 18 | Project: E-Commerce Inventory & Sales Warehouse | `level-18-ecommerce-warehouse-project.sql` | Stock health flags, realized revenue by category, warehouse valuation, `UPDATE`, `DELETE` |
-| 19 | Project: Clinic & Appointment Scheduling System | `level-19-clinic-scheduling-project.sql` | Schedule filtering, earned consultation fees, age bucketing, `CONCAT`, `UPDATE`, `DELETE` |
-| 20 | Project: Personal Expense & Budget Tracker | `level-20-expense-budget-tracker-project.sql` | Budget vs. actual spend, `CASE` alerts, unused payment modes, scalar subqueries, `UPDATE`, `DELETE` |
+## Core SQL Topics
+
+| Topic | Key SQL Concepts |
+| :--- | :--- |
+| **Basic Retrieval** | `SELECT`, column projection, `SELECT *` |
+| **Filtering Numbers** | `WHERE`, `=`, `!=`, `<`, `<=`, `>`, `>=`, `BETWEEN`, `LIMIT` |
+| **Filtering Text** | `WHERE`, `LIKE`, `NOT LIKE`, `%`, `IN` |
+| **Sorting & Limiting** | `DISTINCT`, `ORDER BY`, `ASC`, `DESC`, `LIMIT`, `OFFSET` |
+| **Set Operations** | `UNION`, `UNION ALL`, column aliases |
+| **Inner Joins** | `INNER JOIN`, key matching, `WHERE` & `DISTINCT` with joins |
+| **Outer Joins** | `LEFT JOIN`, `IS NULL`, filtering unmatched rows |
+| **Null Handling** | `IS NULL`, `IS NOT NULL`, `COALESCE` |
+| **Expressions & Aliases** | Arithmetic expressions, `AS` aliases, filtering computed values |
+| **Aggregate Functions** | `COUNT(*)`, `SUM`, `AVG`, `MIN`, `MAX` |
+| **Grouping Data** | `GROUP BY`, per-group aggregations, sorting grouped results |
+| **Filtering Groups** | `HAVING` vs `WHERE`, post-aggregation filtering |
+| **Conditional Logic** | `CASE WHEN ... THEN ... ELSE ... END`, conditional `SUM` |
+| **Subqueries** | Scalar subqueries, `IN`, `NOT IN` |
+| **String & Date Functions** | `UPPER`, `LOWER`, `CONCAT`, `CHAR_LENGTH`, `YEAR`, `MONTH` |
+
+---
+
+## Applied Database Projects
+
+| Project Name | Description | SQL Concepts Covered |
+| :--- | :--- | :--- |
+| **Smart Library & Book Lending System** | Relational book catalog, member registry, and lending tracker with overdue detection, daily fine calculation, low-stock alerts, and return workflows. | `CREATE TABLE`, `FOREIGN KEY`, `INSERT`, `INNER JOIN`, `LEFT JOIN`, `CASE`, `DATEDIFF`, `UPDATE`, `DELETE` |
+| **Ride-Share & Fare Analytics** | Driver, rider, and trip database featuring dynamic surge pricing calculations, average speed metrics, driver revenue summaries, tier discounts, and cancellation cleanup. | `DECIMAL`, `INNER JOIN`, `LEFT JOIN`, `CASE`, `ROUND`, `GROUP BY`, `HAVING`, `UPDATE`, `DELETE` |
+| **E-Commerce Inventory & Sales Warehouse** | Supplier, product, and order warehouse tracking stock reorder thresholds, realized category revenue, inventory valuation, and restocking updates. | `FOREIGN KEY`, `INNER JOIN`, `LEFT JOIN`, `CASE`, `COALESCE`, `SUM`, `HAVING`, `UPDATE`, `DELETE` |
+| **Clinic & Appointment Scheduling System** | Doctor, patient, and appointment management system supporting schedule filtering, consultation fee earnings, patient age bucketing, and visit status updates. | `INNER JOIN`, `LEFT JOIN`, `CASE`, `BETWEEN`, `CONCAT`, `GROUP BY`, `HAVING`, `UPDATE`, `DELETE` |
+| **Personal Expense & Budget Tracker** | Monthly category budget tracker comparing budgeted limits against actual expenses across payment modes with overspend alerts and balance summaries. | `UNIQUE`, `FOREIGN KEY`, `LEFT JOIN`, `INNER JOIN`, `CASE`, `HAVING`, scalar subqueries, `UPDATE`, `DELETE` |
